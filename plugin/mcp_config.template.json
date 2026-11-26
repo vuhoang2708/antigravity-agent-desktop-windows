@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "{{SERVER_NAME}}": {
+      "command": "{{BINARY_PATH}}",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "AGENT_DESKTOP_HOME": "{{HOME_PATH}}"
+      }
+    }
+  }
+}

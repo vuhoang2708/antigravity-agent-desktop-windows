@@ -1,0 +1,19 @@
+{
+  "name": "agent-desktop-windows",
+  "displayName": "Agent Desktop Windows",
+  "version": "1.0.0",
+  "description": "Bộ điều khiển và kiểm chứng ứng dụng Windows Desktop qua Windows UI Automation (MCP) dành cho Antigravity — mặc định headless an toàn, tách riêng kỹ năng --headed.",
+  "author": {
+    "name": "vuhoang2708",
+    "url": "https://github.com/vuhoang2708"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vuhoang2708/antigravity-agent-desktop-windows"
+  },
+  "suggestedPrompts": [
+    "Kiểm tra trạng thái agent-desktop và liệt kê các cửa sổ Windows đang mở (headless)",
+    "Chụp ảnh và tóm tắt trạng thái hiện tại của cửa sổ ứng dụng tôi đang mở",
+    "Hướng dẫn bật chế độ --headed an toàn khi gặp popup ứng dụng Electron không bấm được"
+  ]
+}

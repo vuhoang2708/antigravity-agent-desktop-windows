@@ -1,0 +1,15 @@
+node_modules/
+*.bak
+*.bak.*
+*.exe
+*.png
+*.jpg
+*.jpeg
+*.pdf
+.env
+.env.*
+plugin/mcp_config.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

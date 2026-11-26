@@ -1,0 +1,11 @@
+antigravity-agent-desktop-windows
+Copyright 2026 vuhoang2708
+
+This project packages Windows 11 setup automation, NTFS DACL hardening,
+Antigravity Native Plugin scaffolding, and dual operational skills for:
+
+  vercel-labs/agent-desktop (Apache License 2.0)
+  https://github.com/vercel-labs/agent-desktop
+
+No upstream binary executables are redistributed in this repository.
+The installer fetches `agent-desktop` directly from the official npm registry.
